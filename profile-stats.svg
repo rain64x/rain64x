@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Mahesh Anand Kadri&#39;s GitHub Stats, Rank: B</title>
-        <desc id="descId">Total Stars Earned: 8, Total Commits  : 78, Total PRs: 844, Total Issues: 47, Contributed to (last year): 21</desc>
+        <desc id="descId">Total Stars Earned: 8, Total Commits  : 78, Total PRs: 847, Total Issues: 47, Contributed to (last year): 21</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 144.19899520140305;
+        stroke-dashoffset: 143.90869052869303;
       }
     }
   
@@ -185,7 +185,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >844</text>
+      >847</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
