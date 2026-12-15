@@ -1,4 +1,4 @@
-[![My portfolio](./banner.png)](https://mak33.com)
+[![My portfolio](./banner.png)](https://mak.kiwi)
 
 ---
 ## :hammer_and_wrench: Languages and Tools :
